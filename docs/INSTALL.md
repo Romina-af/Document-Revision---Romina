@@ -28,14 +28,14 @@ Depending on your computer, you may need to use `python3` or `py` instead of `py
 
 ### Step 2: Download the project files
 
-1. Open the LogLens repository on GitHub.
+1. Open the [LogLens repository](https://github.com/Romina-af/Document-Revision---Romina) on GitHub.
 2. Click the **Code** button.
 3. Select **Download ZIP**.
 4. Extract the downloaded ZIP file to a location you can easily access.
 
 ### Step 3: Locate the repository root
 
-Open your terminal and navigate to the extracted project folder using the `cd` command.
+In your terminal, use the cd command to go to the folder you extracted. This folder is the repository root.
 
 For example:
 
@@ -58,9 +58,7 @@ To count all records in the sample file, run:
 ```bash
 python loglens.py --file data/sample_logs.csv
 ```
-
 Expected output:
-
 ```text
 Records matching ALL: 6
 ```
@@ -72,7 +70,6 @@ python loglens.py --file data/sample_logs.csv --level ERROR
 ```
 
 Expected output:
-
 ```text
 Records matching ERROR: 2
 ```
